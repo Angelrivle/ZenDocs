@@ -23,6 +23,14 @@ export const metadata: Metadata = {
 export default function Layout({ children }: LayoutProps<'/'>) {
   return (
     <html lang="es" className={geist.className} suppressHydrationWarning>
+      <head>
+        <script
+          defer
+          data-site="zn_1cb5eb7960d3"
+          data-domain="docs.zenforge.online"
+          src="http://localhost:5173/tracker.js"
+        />
+      </head>
       <body className="flex flex-col min-h-screen">
         <RootProvider
           search={{
